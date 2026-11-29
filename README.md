@@ -124,7 +124,7 @@ def surfacearea(request):
     return render(request, 'mathapp/math.html', context)
 ```
 ## HOMEPAGE:
-<img width="1920" height="1007" alt="Screenshot (495)" src="https://github.com/user-attachments/assets/d82a77ca-b594-4939-a38c-908225aa14dc" />
+<img width="1920" height="905" alt="Screenshot (496)" src="https://github.com/user-attachments/assets/a962662a-4701-4f9b-89dc-d06e0f10d326" />
 
 ## RESULT:
 The program for performing server side processing is completed successfully.
