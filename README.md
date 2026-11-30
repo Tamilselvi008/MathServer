@@ -96,33 +96,8 @@ h1 {
 ```
 
 ## SERVER SIDE PROCESSING:
-```
-from django.shortcuts import render
+<img width="1920" height="1007" alt="Screenshot (495)" src="https://github.com/user-attachments/assets/ff97b094-072a-48f2-9026-07cdd13d8ac1" />
 
-def surfacearea(request):
-    context = {}
-    context['area'] = "0"
-    context['r'] = "0"
-    context['h'] = "0"
-    
-    if request.method == 'POST':
-        print("POST method is used")
-        
-        print('request.POST:', request.POST)
-        
-        r = request.POST.get('radius', '0') 
-        h = request.POST.get('height', '0') 
-        print('radius =', r)
-        print('height =', h)
-        
-        area = 2 * 3.14 * int(r) * int(h) + 2*3.14*int(r)*int(r)
-        context['area'] = area
-        context['r'] = r
-        context['h'] = h
-        print('Area =', area)
-    
-    return render(request, 'mathapp/math.html', context)
-```
 ## HOMEPAGE:
 <img width="1920" height="905" alt="Screenshot (496)" src="https://github.com/user-attachments/assets/a962662a-4701-4f9b-89dc-d06e0f10d326" />
 
